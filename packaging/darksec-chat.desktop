@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=DarkSec Chat
+Comment=Join the public darksec.uk chat room
+Exec=/usr/share/APPLaunch/bin/darksec-chat
+Terminal=false
+Icon=share/images/darksec-chat.png
+Type=Application
+Categories=Network;Chat;
